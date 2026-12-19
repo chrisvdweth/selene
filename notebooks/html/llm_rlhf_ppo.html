@@ -9005,7 +9005,7 @@ $$</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p style="text-align: justify;">$$\large
-\hat g_ = \sum_{t=1}^T\nabla_\theta\log\pi_\theta(y_t\mid\mathbf{x},\mathbf{y}_{&lt;t})\;\underbrace{\left[r_\phi(\mathbf{x},\mathbf{y}) - \beta\sum_{\textcolor{red}{k=t}}^{T}\kappa_k\right]}_{\hat R_t(\mathbf{x},\mathbf{y})}
+\hat g_ = \sum_{t=1}^T\nabla_\theta\log\pi_\theta(y_t\mid\mathbf{x},\mathbf{y}_{&lt;t})\;\underbrace{\left[r_\phi(\mathbf{x},\mathbf{y}) - \beta\sum_{k=t}^{T}\kappa_k\right]}_{\hat R_t(\mathbf{x},\mathbf{y})}
 $$</p>
 </div>
 </div>
@@ -9027,7 +9027,7 @@ $$</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p style="text-align: justify;">$$\large
-\hat{R}(\mathbf{x},\mathbf{y}) = r_\phi(\mathbf{x},\mathbf{y}) - \beta\sum_{\textcolor{red}{k=t}}^{T}\log\frac{\pi_\theta(y_t\mid\mathbf{x},\mathbf{y}_{&lt;k})}{\pi_{\text{ref}}(y_k\mid\mathbf{x},\mathbf{y}_{&lt;k})}
+\hat{R}(\mathbf{x},\mathbf{y}) = r_\phi(\mathbf{x},\mathbf{y}) - \beta\sum_{k=t}^{T}\log\frac{\pi_\theta(y_t\mid\mathbf{x},\mathbf{y}_{&lt;k})}{\pi_{\text{ref}}(y_k\mid\mathbf{x},\mathbf{y}_{&lt;k})}
 $$</p>
 </div>
 </div>
@@ -9049,7 +9049,7 @@ $$</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p style="text-align: justify;">$$\large
-G_t(\mathbf{x},\mathbf{y})=\sum_{\textcolor{red}{k=t}}^{T}\hat{R}_{k}(\mathbf{x},\mathbf{y})=r_\phi(\mathbf{x},\mathbf{y})-\beta\sum_{\textcolor{red}{k=t}}^{T}\log\frac{\pi_\theta(y_{\textcolor{red}{k}}\mid\mathbf{x},\mathbf{y}_{&lt;\textcolor{red}{k}})}{\pi_{\text{ref}}(y_{\textcolor{red}{k}}\mid\mathbf{x},\mathbf{y}_{&lt;\textcolor{red}{k}})}
+G_t(\mathbf{x},\mathbf{y})=\sum_{k=t}^{T}\hat{R}_{k}(\mathbf{x},\mathbf{y})=r_\phi(\mathbf{x},\mathbf{y})-\beta\sum_{k=t}^{T}\log\frac{\pi_\theta(y_{k}\mid\mathbf{x},\mathbf{y}_{&lt;k})}{\pi_{\text{ref}}(y_{k}\mid\mathbf{x},\mathbf{y}_{&lt;k})}
 $$</p>
 </div>
 </div>
