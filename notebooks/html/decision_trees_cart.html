@@ -7315,7 +7315,7 @@ a.anchor-link {
                 messageStyle: 'none',
                 CommonHTML: {
                     linebreaks: {
-                    automatic: true
+                    automatic: false
                     }
                 }
             });
@@ -7508,20 +7508,23 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style id="scrollmath-style">
+/* MathJax 3 */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding-bottom: 0.5em;
+}
+/* MathJax 2 */
+.MathJax_Display, .MJXc-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+</style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light" style="padding: 0px; margin:0px; background-color: #EFEFEF;">
 <main style="max-width: 800px; margin: auto; padding-top:25px; background-color: white;">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=00a1e9d6-20dd-42c0-ad4a-b9421396917d">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="SELENE Logo" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/logo/selene-logo-640.png" style="max-height:75px;"/></p>
-<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
-</div>
-</div>
-</div>
-</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=dc36b711-5b5b-4108-ba49-d8105a8a9dc4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -7802,7 +7805,7 @@ File 'data/datasets/tabular/classification/example-data-cart-overfitting-underfi
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Decision Tree for Banking Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-banking-example-01.png" style="margin:auto;"/>
+<img alt="Decision Tree for Banking Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-banking-example-01.png" style="margin:auto;display:block;"/>
 </div>
 </div>
 </div>
@@ -7823,7 +7826,7 @@ File 'data/datasets/tabular/classification/example-data-cart-overfitting-underfi
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Decision Tree for Banking Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-banking-example-02.png" style="margin:auto;"/>
+<img alt="Decision Tree for Banking Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-banking-example-02.png" style="margin:auto;display:block;"/>
 </div>
 </div>
 </div>
@@ -7912,7 +7915,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="CART Algorithm - Thresholds Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-nonnominal-thresholds-example.png" style="margin:auto;max-width:600px;width:100%"/>
+<img alt="CART Algorithm - Thresholds Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-nonnominal-thresholds-example.png" style="margin:auto;max-width:600px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8076,7 +8079,7 @@ Candidate thresholds for feature 'Annual_Income':  [45000. 55000. 65000. 72500. 
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="CART Algorithm - Partitions Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-nominal-partitions-example.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="CART Algorithm - Partitions Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-nominal-partitions-example.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8285,7 +8288,7 @@ All partitions for marital statuses:
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="CART Algorithm - Alternative Splits (Example)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-alternative-splits-motivation.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="CART Algorithm - Alternative Splits (Example)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-alternative-splits-motivation.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8532,7 +8535,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="CART Algorithm - Example Split 1" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-alternative-splits-motivation-a.png" style="margin:auto;max-width:350px;width:100%"/>
+<img alt="CART Algorithm - Example Split 1" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-alternative-splits-motivation-a.png" style="margin:auto;max-width:350px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8578,7 +8581,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="CART Algorithm - Example Split 2" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-alternative-splits-motivation-b.png" style="margin:auto;max-width:350px;width:100%"/>
+<img alt="CART Algorithm - Example Split 2" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-alternative-splits-motivation-b.png" style="margin:auto;max-width:350px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8854,7 +8857,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="CART Algorithm - Alternative Splits (Example for Regression)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-alternative-splits-motivation-rss.png" style="margin:auto;max-width:850px;width:100%"/>
+<img alt="CART Algorithm - Alternative Splits (Example for Regression)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-alternative-splits-motivation-rss.png" style="margin:auto;max-width:850px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -9354,7 +9357,7 @@ Split:      ([1, 4, 6], [0, 2, 3, 5, 7, 8])
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Decision Tree for Banking Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-banking-example-02.png" style="margin:auto;"/>
+<img alt="Decision Tree for Banking Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-banking-example-02.png" style="margin:auto;display:block;"/>
 </div>
 </div>
 </div>
@@ -9491,7 +9494,7 @@ Split:      ([1, 4, 6], [0, 2, 3, 5, 7, 8])
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="CART Algorithm - Binning Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-nonnominal-thresholds-binning.png" style="margin:auto;max-width:600px;width:100%"/>
+<img alt="CART Algorithm - Binning Example" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/decision-trees/dt-cart-nonnominal-thresholds-binning.png" style="margin:auto;max-width:600px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -10102,7 +10105,17 @@ Split:      ([1, 4, 6], [0, 2, 3, 5, 7, 8])
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=ce62ae08-df62-494d-9e56-8af6887e1943">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d75aadfb-73a1-474d-b410-0718b4f3037d">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=cad51f7b-4624-4da0-b502-466cd2ba736d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>

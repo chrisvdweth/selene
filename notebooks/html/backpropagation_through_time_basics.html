@@ -7315,7 +7315,7 @@ a.anchor-link {
                 messageStyle: 'none',
                 CommonHTML: {
                     linebreaks: {
-                    automatic: true
+                    automatic: false
                     }
                 }
             });
@@ -7508,20 +7508,23 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style id="scrollmath-style">
+/* MathJax 3 */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding-bottom: 0.5em;
+}
+/* MathJax 2 */
+.MathJax_Display, .MJXc-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+</style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light" style="padding: 0px; margin:0px; background-color: #EFEFEF;">
 <main style="max-width: 800px; margin: auto; padding-top:25px; background-color: white;">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=eccb1118-36bc-4b78-9cd6-02ce6296585e">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="SELENE Logo" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/logo/selene-logo-640.png" style="max-height:75px;"/></p>
-<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
-</div>
-</div>
-</div>
-</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4c49fe57-888a-4b1b-8a75-601af52bab9c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -7632,7 +7635,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Abstraction of RNN" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/rnn/basic-rnn-abstraction-labeled.png" style="margin:auto;"/>
+<img alt="Abstraction of RNN" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/rnn/basic-rnn-abstraction-labeled.png" style="margin:auto;display:block;"/>
 </div>
 </div>
 </div>
@@ -7653,7 +7656,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Unrolled RNN" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/rnn/basic-rnn-unrolled.png" style="margin:auto;"/>
+<img alt="Unrolled RNN" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/rnn/basic-rnn-unrolled.png" style="margin:auto;display:block;"/>
 </div>
 </div>
 </div>
@@ -7710,7 +7713,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="RNN Example - Forward Pass (Unrolled)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-loss-sequence-labeling.png" style="margin:auto;max-width:850px;width:100%"/>
+<img alt="RNN Example - Forward Pass (Unrolled)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-loss-sequence-labeling.png" style="margin:auto;max-width:850px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7753,7 +7756,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="RNN Example - Forward Pass (Unrolled)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-loss-classification.png" style="margin:auto;max-width:750px;width:100%"/>
+<img alt="RNN Example - Forward Pass (Unrolled)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-loss-classification.png" style="margin:auto;max-width:750px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7784,7 +7787,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="RNN Example - Forward Pass (Unrolled)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-example-01.png" style="margin:auto;max-width:750px;width:100%"/>
+<img alt="RNN Example - Forward Pass (Unrolled)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-example-01.png" style="margin:auto;max-width:750px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7807,7 +7810,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="RNN Example - Forward &amp; Backward Pass (Unrolled)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-example-02.png" style="margin:auto;max-width:750px;width:100%"/>
+<img alt="RNN Example - Forward &amp; Backward Pass (Unrolled)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-example-02.png" style="margin:auto;max-width:750px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7878,7 +7881,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="RNN Example - Computational Graph" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-example-dependencies-01.png" style="margin:auto;max-width:850px;width:100%"/>
+<img alt="RNN Example - Computational Graph" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-example-dependencies-01.png" style="margin:auto;max-width:850px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8289,7 +8292,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="RNN Example - Computational Graph (Backpropagation Paths)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-example-dependencies-02.png" style="margin:auto;max-width:850px;width:100%"/>
+<img alt="RNN Example - Computational Graph (Backpropagation Paths)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/bptt/bptt-example-dependencies-02.png" style="margin:auto;max-width:850px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8976,7 +8979,17 @@ $$
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=357e6518-3040-4ba0-a025-35c7b4deb9ab">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2303ed23-55d7-4df4-a80d-6c19e47f67d5">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=281b205c-a9be-42f5-b438-65b7106b5571">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>

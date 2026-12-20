@@ -7315,7 +7315,7 @@ a.anchor-link {
                 messageStyle: 'none',
                 CommonHTML: {
                     linebreaks: {
-                    automatic: true
+                    automatic: false
                     }
                 }
             });
@@ -7508,20 +7508,23 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style id="scrollmath-style">
+/* MathJax 3 */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding-bottom: 0.5em;
+}
+/* MathJax 2 */
+.MathJax_Display, .MJXc-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+</style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light" style="padding: 0px; margin:0px; background-color: #EFEFEF;">
 <main style="max-width: 800px; margin: auto; padding-top:25px; background-color: white;">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=052cdf87-c67b-47a5-bcd8-a0a351eed616">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="SELENE Logo" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/logo/selene-logo-640.png" style="max-height:75px;"/></p>
-<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
-</div>
-</div>
-</div>
-</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8be3df54-d4e1-4c0c-935e-74309e98e5da">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -7648,7 +7651,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="LLM Agents - Basic Architecutre" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-basic-architecture.png" style="margin:auto;max-width:900px;width:100%"/>
+<img alt="LLM Agents - Basic Architecutre" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-basic-architecture.png" style="margin:auto;max-width:900px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7679,7 +7682,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="LLM Agents - Agentic Loop" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-agentic-loop.png" style="margin:auto;max-width:600px;width:100%"/>
+<img alt="LLM Agents - Agentic Loop" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-agentic-loop.png" style="margin:auto;max-width:600px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7745,7 +7748,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="LLM without Memory" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/screenshots/aiagents/ai-agents-motivation-no-memory.png" style="margin:auto;max-width:500px;width:100%"/>
+<img alt="LLM without Memory" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/screenshots/aiagents/ai-agents-motivation-no-memory.png" style="margin:auto;max-width:500px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8013,7 +8016,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=49f5bb7f-94a0-4d1b-90ef-8f12bbef20af">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=49f5bb7f-94a0-4d1b-90ef-8f12bbef20af">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8023,25 +8026,6 @@ a.anchor-link {
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre style="overflow-x: auto; white-space: pre; max-width: 100%;"><span></span><span class="n">memory</span> <span class="o">=</span> <span class="n">Memory</span><span class="p">(</span><span class="n">openai_client</span><span class="p">)</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child" style="table-layout: auto;">
-
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">Loading weights:   0%|          | 0/103 [00:00&lt;?, ?it/s]</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child" style="table-layout: auto;">
-
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-</pre>
 </div>
 </div>
 </div>
@@ -8212,7 +8196,7 @@ The user is creating an educational notebook about reinforcement learning.
 
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre style="overflow-x: auto; white-space: pre; max-width: 100%;">User is building a reinforcement learning notebook.
-The notebook will be organized around the agent-environment loop.
+User's notebook will be organized around the agent-environment loop.
 </pre>
 </div>
 </div>
@@ -8591,7 +8575,7 @@ The notebook will be organized around the agent-environment loop.
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">Call function 'buy_shares' with arguments: {'symbol': 'MSFT', 'amount': '100', 'price': '50'}
+<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">Call function 'buy_shares' with arguments: {'symbol': 'MSFT', 'amount': 100, 'price': 50}
 </pre>
 </div>
 </div>
@@ -8705,7 +8689,7 @@ The notebook will be organized around the agent-environment loop.
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">I can check the current temperature, but I don't have the capability to directly check if it is raining in Paris. Would you like to know the temperature instead?
+<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">I currently do not have access to real-time weather data. Please check a reliable weather website or app for the latest information on rain in Paris.
 </pre>
 </div>
 </div>
@@ -8748,7 +8732,7 @@ The notebook will be organized around the agent-environment loop.
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="LLM Agents - Agentic Loop" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-agentic-loop.png" style="margin:auto;max-width:600px;width:100%"/>
+<img alt="LLM Agents - Agentic Loop" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-agentic-loop.png" style="margin:auto;max-width:600px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8959,7 +8943,7 @@ The notebook will be organized around the agent-environment loop.
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f8b456dd-bd38-4de6-912f-c6fccfbbee75">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=f8b456dd-bd38-4de6-912f-c6fccfbbee75">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8986,18 +8970,6 @@ The notebook will be organized around the agent-environment loop.
     <span class="s2">"The fiscal year of the university the user works starts on April 1."</span>
 <span class="p">])</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child" style="table-layout: auto;">
-
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">Loading weights:   0%|          | 0/103 [00:00&lt;?, ?it/s]</pre>
 </div>
 </div>
 </div>
@@ -9084,7 +9056,7 @@ The notebook will be organized around the agent-environment loop.
 	- The user wants all code examples written in Python 3.12 with type hints.
 	- The user lives in Singapore and works in the Asia/Singapore time zone.
 [TOOLS] Call 'get_temperature' with arguments: {'city': 'Paris'}
-[ANSWER]: The current temperature in Paris is -7.1°C.
+[ANSWER]: The current temperature in Paris is 5.9°C.
 </pre>
 </div>
 </div>
@@ -9129,7 +9101,7 @@ The notebook will be organized around the agent-environment loop.
 	- The user wants all code examples written in Python 3.12 with type hints.
 	- The user lives in Singapore and works in the Asia/Singapore time zone.
 [TOOLS] Call 'add_numbers' with arguments: {'a': 1002, 'b': 4002}
-[ANSWER]: 1002 + 4002 equals 5004.
+[ANSWER]: The result of 1002 + 4002 is 5004.
 </pre>
 </div>
 </div>
@@ -9173,7 +9145,7 @@ The notebook will be organized around the agent-environment loop.
 	- The user always wants temperatures in Celsius and distances in kilometers.
 	- The user has recently created a brokerage account for buying stocks.
 	- The user lives in Singapore and works in the Asia/Singapore time zone.
-[ANSWER]: Please provide the amount of Microsoft shares you would like to buy.
+[ANSWER]: Please specify the amount of Microsoft shares you would like to buy.
 </pre>
 </div>
 </div>
@@ -9217,7 +9189,7 @@ The notebook will be organized around the agent-environment loop.
 	- The user works as a lecturer at a large university.
 	- The user always wants temperatures in Celsius and distances in kilometers.
 [TOOLS] Call 'buy_shares' with arguments: {'symbol': 'MSFT', 'amount': '100', 'price': '100'}
-[ANSWER]: The order for 100 Microsoft (MSFT) shares at $100 per share has been successfully placed.
+[ANSWER]: Order for 100 MSFT shares at $100 per share has been successfully placed.
 </pre>
 </div>
 </div>
@@ -9440,7 +9412,7 @@ The notebook will be organized around the agent-environment loop.
 
             <span class="c1"># Extract and print though (if requested)</span>
             <span class="n">thought</span> <span class="o">=</span> <span class="n">action</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"thought"</span><span class="p">,</span> <span class="s2">""</span><span class="p">)</span>
-            <span class="k">if</span> <span class="n">verbose</span> <span class="o">==</span> <span class="kc">True</span> <span class="ow">and</span> <span class="n">thought</span> <span class="ow">is</span> <span class="ow">not</span> <span class="s2">""</span><span class="p">:</span> <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"[THOUGHT] </span><span class="si">{</span><span class="n">thought</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">verbose</span> <span class="o">==</span> <span class="kc">True</span> <span class="ow">and</span> <span class="n">thought</span> <span class="o">!=</span> <span class="s2">""</span><span class="p">:</span> <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"[THOUGHT] </span><span class="si">{</span><span class="n">thought</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
             <span class="c1"># If requested by the LLM, handle the tool call</span>
             <span class="k">if</span> <span class="n">action_type</span> <span class="o">==</span> <span class="s2">"tool_call"</span><span class="p">:</span>
@@ -9497,7 +9469,7 @@ The notebook will be organized around the agent-environment loop.
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=87be69f4-9416-4900-b3de-a85aa9fec631">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=87be69f4-9416-4900-b3de-a85aa9fec631">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9524,18 +9496,6 @@ The notebook will be organized around the agent-environment loop.
     <span class="s2">"The fiscal year of the university the user works starts on April 1."</span>
 <span class="p">])</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child" style="table-layout: auto;">
-
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">Loading weights:   0%|          | 0/103 [00:00&lt;?, ?it/s]</pre>
 </div>
 </div>
 </div>
@@ -9577,7 +9537,7 @@ The notebook will be organized around the agent-environment loop.
 	- The user of travels acorss South-East Asia but also to Europe.
 	- The user always wants temperatures in Celsius and distances in kilometers.
 	- The fiscal year of the university the user works starts on April 1.
-[THOUGHT] The user is asking for a general knowledge question that does not require any tool use.
+[THOUGHT] I can provide a straightforward answer about the capital of France.
 [ANSWER]: The capital of France is Paris.
 </pre>
 </div>
@@ -9621,11 +9581,11 @@ The notebook will be organized around the agent-environment loop.
 	- The user always wants temperatures in Celsius and distances in kilometers.
 	- The user wants all code examples written in Python 3.12 with type hints.
 	- The user lives in Singapore and works in the Asia/Singapore time zone.
-[THOUGHT] I need to get the current temperature for Paris.
+[THOUGHT] I need to get the current temperature in Paris.
 [ACTION] Call get_temperature({'city': 'Paris'})
-[OBSERVATION] 31.2°C
-[THOUGHT] I've obtained the current temperature in Paris.
-[ANSWER]: The current temperature in Paris is 31.2°C.
+[OBSERVATION] -2.3°C
+[THOUGHT] I now have the temperature for Paris.
+[ANSWER]: The current temperature in Paris is -2.3°C.
 </pre>
 </div>
 </div>
@@ -9668,11 +9628,11 @@ The notebook will be organized around the agent-environment loop.
 	- The user always wants temperatures in Celsius and distances in kilometers.
 	- The user wants all code examples written in Python 3.12 with type hints.
 	- The user lives in Singapore and works in the Asia/Singapore time zone.
-[THOUGHT] I need to perform the addition of 1002 and 4002.
+[THOUGHT] I will use the add_numbers tool to perform the addition of 1002 and 4002.
 [ACTION] Call add_numbers({'a': 1002, 'b': 4002})
 [OBSERVATION] 5004
-[THOUGHT] I have the result of the addition, which is 5004.
-[ANSWER]: The result of 1002 + 4002 is 5004.
+[THOUGHT] I have the result of the addition, which is 5004, and I can provide this as the final answer.
+[ANSWER]: 5004
 </pre>
 </div>
 </div>
@@ -9715,8 +9675,8 @@ The notebook will be organized around the agent-environment loop.
 	- The user always wants temperatures in Celsius and distances in kilometers.
 	- The user has recently created a brokerage account for buying stocks.
 	- The user lives in Singapore and works in the Asia/Singapore time zone.
-[THOUGHT] I need the amount of shares you want to buy to complete this request.
-[ANSWER]: Please specify how many shares of Microsoft you would like to purchase.
+[THOUGHT] I need to know how many shares you want to buy to proceed with the purchase.
+[ANSWER]: How many Microsoft shares would you like to buy?
 </pre>
 </div>
 </div>
@@ -9757,13 +9717,13 @@ The notebook will be organized around the agent-environment loop.
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre style="overflow-x: auto; white-space: pre; max-width: 100%;">[MEMORY] Retrieved facts from long-term memory
 	- The user has recently created a brokerage account for buying stocks.
-	- The user works as a lecturer at a large university.
+	- The user prefers flights with at most one layover and an aisle seat.
 	- The user always wants temperatures in Celsius and distances in kilometers.
-[THOUGHT] Next, I'll proceed to buy 200 shares of Microsoft at 100 dollars per share.
+[THOUGHT] I have all the information needed to make the purchase of Microsoft shares.
 [ACTION] Call buy_shares({'symbol': 'MSFT', 'amount': '200', 'price': '100'})
 [OBSERVATION] Order for 200 MSFT shares for 100 per share successfully placed
-[THOUGHT] The order for 200 shares of Microsoft at 100 dollars each has been successfully placed.
-[ANSWER]: Your order for 200 shares of Microsoft has been successfully placed at 100 dollars per share.
+[THOUGHT] The purchase of 200 Microsoft shares at $100 each was successful. There are no further actions needed at this time.
+[ANSWER]: The order for 200 MSFT shares at $100 per share has been successfully placed.
 </pre>
 </div>
 </div>
@@ -9806,14 +9766,14 @@ The notebook will be organized around the agent-environment loop.
 	- The user lives in Singapore and works in the Asia/Singapore time zone.
 	- The user always wants temperatures in Celsius and distances in kilometers.
 	- The user has recently created a brokerage account for buying stocks.
-[THOUGHT] I need to check the current temperatures in both Singapore and Jakarta to determine which is warmer.
+[THOUGHT] To compare the temperatures, I need to first get the current temperature in Jakarta.
 [ACTION] Call get_temperature({'city': 'Jakarta'})
-[OBSERVATION] 24.3°C
-[THOUGHT] Now I will check the temperature in Singapore to compare it with Jakarta's temperature.
+[OBSERVATION] -7.8°C
+[THOUGHT] Now I will get the current temperature in Singapore to compare it with Jakarta's temperature.
 [ACTION] Call get_temperature({'city': 'Singapore'})
-[OBSERVATION] 9.8°C
-[THOUGHT] Since the temperature in Singapore is 9.8°C and in Jakarta it is 24.3°C, it is currently warmer in Jakarta than in Singapore.
-[ANSWER]: No, it is not warmer in Singapore than in Jakarta.
+[OBSERVATION] 3.4°C
+[THOUGHT] I have both temperatures: Singapore is currently at 3.4°C and Jakarta is at -7.8°C. Since 3.4°C is higher than -7.8°C, it is currently warmer in Singapore than in Jakarta.
+[ANSWER]: Yes, it is currently warmer in Singapore than in Jakarta.
 </pre>
 </div>
 </div>
@@ -9886,7 +9846,17 @@ The notebook will be organized around the agent-environment loop.
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=6a6956fb-954a-46f0-b691-5d58657ef0f0">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3573e3f9-5af7-449b-adb3-5478b848b6a4">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=04f31848-5ed6-4a9b-ab25-13fff925f460">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>

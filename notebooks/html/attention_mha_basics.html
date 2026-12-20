@@ -7315,7 +7315,7 @@ a.anchor-link {
                 messageStyle: 'none',
                 CommonHTML: {
                     linebreaks: {
-                    automatic: true
+                    automatic: false
                     }
                 }
             });
@@ -7508,20 +7508,23 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style id="scrollmath-style">
+/* MathJax 3 */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding-bottom: 0.5em;
+}
+/* MathJax 2 */
+.MathJax_Display, .MJXc-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+</style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light" style="padding: 0px; margin:0px; background-color: #EFEFEF;">
 <main style="max-width: 800px; margin: auto; padding-top:25px; background-color: white;">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4c21c666-0f67-41f8-814e-ba36249ba151">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="SELENE Logo" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/logo/selene-logo-640.png" style="max-height:75px;"/></p>
-<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
-</div>
-</div>
-</div>
-</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a7a20bc7-106e-4ef6-b713-5dfd44e26251">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -7613,7 +7616,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Advanced Example - Computational Graph" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-motivation-basic-embedding-01.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="Advanced Example - Computational Graph" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-motivation-basic-embedding-01.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7634,7 +7637,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Advanced Example - Computational Graph" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-motivation-basic-embedding-02.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="Advanced Example - Computational Graph" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-motivation-basic-embedding-02.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7674,7 +7677,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Attention Head (Conceptual Idea)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-core-idea.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="Attention Head (Conceptual Idea)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-core-idea.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7704,7 +7707,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Multi-Head Attention (Conceptual Idea)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/multi-head-attention-core-idea.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="Multi-Head Attention (Conceptual Idea)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/multi-head-attention-core-idea.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7839,7 +7842,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Self-Attention: Input Embedding Matrix" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-input-embedding.png" style="margin:auto;max-width:500px;width:100%"/>
+<img alt="Self-Attention: Input Embedding Matrix" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-input-embedding.png" style="margin:auto;max-width:500px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8001,7 +8004,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Self-Attention: QKV Transformation" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-qkv-transformation.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="Self-Attention: QKV Transformation" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-qkv-transformation.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8032,7 +8035,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Self-Attention: Attention Scores" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-scores.png" style="margin:auto;max-width:600px;width:100%"/>
+<img alt="Self-Attention: Attention Scores" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-scores.png" style="margin:auto;max-width:600px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8062,7 +8065,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Self-Attention: Attention Weights" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-weights.png" style="margin:auto;max-width:450px;width:100%"/>
+<img alt="Self-Attention: Attention Weights" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-weights.png" style="margin:auto;max-width:450px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8092,7 +8095,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Self-Attention: Attention Weights" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-output.png" style="margin:auto;max-width:650px;width:100%"/>
+<img alt="Self-Attention: Attention Weights" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-output.png" style="margin:auto;max-width:650px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8144,7 +8147,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Self-Attention in Decoder" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-full.png" style="margin:auto;max-width:1000px;width:100%"/>
+<img alt="Self-Attention in Decoder" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-self-attention-full.png" style="margin:auto;max-width:1000px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8164,7 +8167,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Attention is all you Need: Scaled Dot-Prodict Attention" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-paper-01.png" style="margin:auto;max-width:250px;width:100%"/>
+<img alt="Attention is all you Need: Scaled Dot-Prodict Attention" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-paper-01.png" style="margin:auto;max-width:250px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8242,7 +8245,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Self-Attention in Decoder" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-decoder-self-attention-full.png" style="margin:auto;max-width:1000px;width:100%"/>
+<img alt="Self-Attention in Decoder" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-decoder-self-attention-full.png" style="margin:auto;max-width:1000px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8263,7 +8266,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Cross-Attention in Decoder" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-decoder-cross-attention-full.png" style="margin:auto;max-width:1000px;width:100%"/>
+<img alt="Cross-Attention in Decoder" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-decoder-cross-attention-full.png" style="margin:auto;max-width:1000px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8293,7 +8296,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Attention is all you Need: Attention Head" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-paper-02.png" style="margin:auto;max-width:350px;width:100%"/>
+<img alt="Attention is all you Need: Attention Head" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-paper-02.png" style="margin:auto;max-width:350px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8499,7 +8502,7 @@ Shape of output tensor for the decoder: torch.Size([1, 5, 6])
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Attention is all you Need: Multi-Head Attention" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-paper-03.png" style="margin:auto;max-width:350px;width:100%"/>
+<img alt="Attention is all you Need: Multi-Head Attention" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-paper-03.png" style="margin:auto;max-width:350px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8673,7 +8676,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Cross-Attention in Decoder" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-mha-output.png" style="margin:auto;max-width:1000px;width:100%"/>
+<img alt="Cross-Attention in Decoder" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-encoder-mha-output.png" style="margin:auto;max-width:1000px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8926,7 +8929,7 @@ torch.Size([1, 5, 12])
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Complete Transformer Architecture (with attention layers highlighted)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-highlight-transformer.png" style="margin:auto;max-width:500px;width:100%"/>
+<img alt="Complete Transformer Architecture (with attention layers highlighted)" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/attention/attention-highlight-transformer.png" style="margin:auto;max-width:500px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8997,7 +9000,17 @@ torch.Size([1, 5, 12])
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=a63071d3-008d-41ca-9e48-49bd5cff13bc">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8018f898-efc7-4720-82ce-6e14d0e9b498">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=bdf46f1b-8173-4c2f-92d8-4e0b86679c31">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>

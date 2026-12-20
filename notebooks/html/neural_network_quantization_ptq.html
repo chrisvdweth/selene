@@ -7315,7 +7315,7 @@ a.anchor-link {
                 messageStyle: 'none',
                 CommonHTML: {
                     linebreaks: {
-                    automatic: true
+                    automatic: false
                     }
                 }
             });
@@ -7508,20 +7508,23 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style id="scrollmath-style">
+/* MathJax 3 */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding-bottom: 0.5em;
+}
+/* MathJax 2 */
+.MathJax_Display, .MJXc-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+</style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light" style="padding: 0px; margin:0px; background-color: #EFEFEF;">
 <main style="max-width: 800px; margin: auto; padding-top:25px; background-color: white;">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=85b7a37a-1f59-4cfd-a206-0c69550e02c3">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="SELENE Logo" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/logo/selene-logo-640.png" style="max-height:75px;"/></p>
-<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
-</div>
-</div>
-</div>
-</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bf76fc85-3035-494f-ac97-69f3373a2f3c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -7567,10 +7570,7 @@ a.anchor-link {
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">W0917 16:19:50.912000 205480 site-packages/torch/utils/_pytree.py:630] &lt;enum 'KernelPreference'&gt; is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
-</pre>
-</div>
+
 </div>
 </div>
 </div>
@@ -7774,7 +7774,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-input-fp32-subset.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-input-fp32-subset.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7796,7 +7796,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-asymmetric.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-asymmetric.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7840,7 +7840,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-symmetric.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-symmetric.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7905,7 +7905,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-asymmetric-outlier.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-asymmetric-outlier.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7926,7 +7926,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-symmetric-outlier.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-symmetric-outlier.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8024,7 +8024,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-linear-layer-01.png" style="margin:auto;max-width:500px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-linear-layer-01.png" style="margin:auto;max-width:500px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8058,7 +8058,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-linear-layer-02.png" style="margin:auto;max-width:600px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-linear-layer-02.png" style="margin:auto;max-width:600px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8205,7 +8205,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-linear-layer-03.png" style="margin:auto;max-width:650px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-linear-layer-03.png" style="margin:auto;max-width:650px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -9269,10 +9269,7 @@ $\begin{bmatrix} 103 &amp; 113 &amp; -51 &amp; 127 \\ -49 &amp; 16 &amp; -90 &am
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">W0917 16:19:57.768000 205480 site-packages/torch/utils/_pytree.py:630] &lt;enum 'ScaleCalculationMode'&gt; is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -9903,7 +9900,17 @@ The seasons are caused by a combination of factors, including the position of th
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=f02cb16d-b20e-4403-93d2-b8a038777f4a">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=56943bce-7560-46e5-9977-aeb426db6194">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=3dbba2f0-af9c-4e98-9105-7f7d121b8eb5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>

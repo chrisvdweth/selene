@@ -7315,7 +7315,7 @@ a.anchor-link {
                 messageStyle: 'none',
                 CommonHTML: {
                     linebreaks: {
-                    automatic: true
+                    automatic: false
                     }
                 }
             });
@@ -7508,20 +7508,23 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style id="scrollmath-style">
+/* MathJax 3 */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding-bottom: 0.5em;
+}
+/* MathJax 2 */
+.MathJax_Display, .MJXc-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+</style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light" style="padding: 0px; margin:0px; background-color: #EFEFEF;">
 <main style="max-width: 800px; margin: auto; padding-top:25px; background-color: white;">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=052cdf87-c67b-47a5-bcd8-a0a351eed616">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="SELENE Logo" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/logo/selene-logo-640.png" style="max-height:75px;"/></p>
-<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
-</div>
-</div>
-</div>
-</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=81dde7e0-7987-4960-85eb-100cd75507cf">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -7653,7 +7656,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="LLM Agents - Basic Architecutre" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-basic-architecture.png" style="margin:auto;max-width:900px;width:100%"/>
+<img alt="LLM Agents - Basic Architecutre" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-basic-architecture.png" style="margin:auto;max-width:900px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -7684,7 +7687,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="LLM Agents - Agentic Loop" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-agentic-loop.png" style="margin:auto;max-width:600px;width:100%"/>
+<img alt="LLM Agents - Agentic Loop" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-agentic-loop.png" style="margin:auto;max-width:600px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8115,7 +8118,7 @@ useful facts, return an empty list.
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="LLM Agents - Agentic Loop" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-agentic-loop.png" style="margin:auto;max-width:600px;width:100%"/>
+<img alt="LLM Agents - Agentic Loop" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/aiagents/ai-agents-agentic-loop.png" style="margin:auto;max-width:600px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8933,7 +8936,7 @@ useful facts, return an empty list.
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=998498c0-b89e-44a9-810e-90180c0b621b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=998498c0-b89e-44a9-810e-90180c0b621b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8960,25 +8963,6 @@ useful facts, return an empty list.
     <span class="s2">"The fiscal year of the university the user works starts on April 1."</span>
 <span class="p">])</span>
 </pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child" style="table-layout: auto;">
-
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">Loading weights:   0%|          | 0/103 [00:00&lt;?, ?it/s]</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child" style="table-layout: auto;">
-
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-</pre>
 </div>
 </div>
 </div>
@@ -9022,26 +9006,26 @@ useful facts, return an empty list.
 	- The user of travels acorss South-East Asia but also to Europe.
 	- The user always wants temperatures in Celsius and distances in kilometers.
 	- The fiscal year of the university the user works starts on April 1.
-[THOUGHT] I need to create a plan to first confirm the capital of France and then compose the answer for the user.
+[THOUGHT] I need to plan the steps to gather the necessary information to answer the question about the capital of France.
 [PLAN] Current plan and progress:
-	- confirm the capital of France (pending) 
-	- compose the answer for the user (pending) 
-[THOUGHT] I will now work on confirming the capital of France, which is the first step in the plan.
+	- Identify the capital of France (pending) 
+	- Compose a response with the capital of France (pending) 
+[THOUGHT] I'm now working on the first step to identify the capital of France.
 [PLAN] Current plan and progress:
-	- confirm the capital of France (in_progress) 
-	- compose the answer for the user (pending) 
-[THOUGHT] The capital of France is Paris.
+	- Identify the capital of France (in_progress) 
+	- Compose a response with the capital of France (pending) 
+[THOUGHT] The capital of France is known to be Paris.
 [PLAN] Current plan and progress:
-	- confirm the capital of France (done) 
-	- compose the answer for the user (pending) 
-[THOUGHT] Now I will compose the answer that the capital of France is Paris.
+	- Identify the capital of France (done) 
+	- Compose a response with the capital of France (pending) 
+[THOUGHT] Now that I have identified the capital of France as Paris, I will compose the final response.
 [PLAN] Current plan and progress:
-	- confirm the capital of France (done) 
-	- compose the answer for the user (in_progress) 
-[THOUGHT] I have completed all steps, confirming the capital of France as Paris and composing the answer.
+	- Identify the capital of France (done) 
+	- Compose a response with the capital of France (in_progress) 
+[THOUGHT] I can now provide the final answer since all steps have been completed.
 [PLAN] Current plan and progress:
-	- confirm the capital of France (done) 
-	- compose the answer for the user (done) 
+	- Identify the capital of France (done) 
+	- Compose a response with the capital of France (done) 
 [ANSWER]: The capital of France is Paris.
 </pre>
 </div>
@@ -9097,29 +9081,26 @@ useful facts, return an empty list.
 	- The user always wants temperatures in Celsius and distances in kilometers.
 	- The user wants all code examples written in Python 3.12 with type hints.
 	- The user lives in Singapore and works in the Asia/Singapore time zone.
-[THOUGHT] To find the current temperature in Paris, I need to first call the temperature fetching tool and then provide the answer based on that result.
+[THOUGHT] To determine the current temperature in Paris, I need to call the appropriate tool to fetch the data, and then I will compose the answer.
 [PLAN] Current plan and progress:
-	- Get the current temperature for Paris. (pending) 
-	- Compose the answer with the temperature result. (pending) 
-[THOUGHT] I will now call the temperature fetching tool to get the current temperature in Paris.
+	- Get the current temperature for Paris using the get_temperature tool. (pending) 
+	- Compose the answer with the retrieved temperature. (pending) 
+[THOUGHT] I will now fetch the current temperature in Paris.
 [PLAN] Current plan and progress:
-	- Get the current temperature for Paris. (in_progress) 
-	- Compose the answer with the temperature result. (pending) 
+	- Get the current temperature for Paris using the get_temperature tool. (in_progress) 
+	- Compose the answer with the retrieved temperature. (pending) 
 [ACTION] Call get_temperature({'city': 'Paris'})
-[OBSERVATION] 6.2°C
-[THOUGHT] The temperature in Paris has been retrieved successfully.
+[OBSERVATION] 25.3°C
+[THOUGHT] The temperature in Paris has been retrieved successfully. I will now compose the answer with this information.
 [PLAN] Current plan and progress:
-	- Get the current temperature for Paris. (done) 
-	- Compose the answer with the temperature result. (pending) 
-[THOUGHT] The current temperature in Paris is 6.2°C, so I will now compose the answer.
+	- Get the current temperature for Paris using the get_temperature tool. (done) 
+	- Compose the answer with the retrieved temperature. (in_progress) 
+[REJECTED] All steps are complete. Return 'final_answer'.
+[THOUGHT] All steps are complete, and I can now provide the final answer regarding the temperature in Paris.
 [PLAN] Current plan and progress:
-	- Get the current temperature for Paris. (done) 
-	- Compose the answer with the temperature result. (in_progress) 
-[THOUGHT] All steps are completed, and I can now provide the answer.
-[PLAN] Current plan and progress:
-	- Get the current temperature for Paris. (done) 
-	- Compose the answer with the temperature result. (done) 
-[ANSWER]: The current temperature in Paris is 6.2°C.
+	- Get the current temperature for Paris using the get_temperature tool. (done) 
+	- Compose the answer with the retrieved temperature. (done) 
+[ANSWER]: The current temperature in Paris is 25.3°C.
 </pre>
 </div>
 </div>
@@ -9174,67 +9155,36 @@ useful facts, return an empty list.
 	- The user always wants temperatures in Celsius and distances in kilometers.
 	- The user lives in Singapore and works in the Asia/Singapore time zone.
 	- The user of travels acorss South-East Asia but also to Europe.
-[THOUGHT] To determine which city is warmer, I need to get the current temperature for each city and then compare them.
+[THOUGHT] To determine which city is currently warmer, I need to get the temperatures for Singapore, Jakarta, and Paris. I'll start by checking the current temperatures in Singapore and Jakarta, as I already know the temperature in Paris.
 [PLAN] Current plan and progress:
 	- Get the current temperature in Singapore (pending) 
 	- Get the current temperature in Jakarta (pending) 
-	- Get the current temperature in Paris (pending) 
-	- Compare the temperatures of Singapore, Jakarta, and Paris to determine which is warmer (pending) 
-[THOUGHT] I will first get the current temperature in Singapore to start the comparison.
+[THOUGHT] I will now get the current temperature in Singapore to compare with Jakarta and Paris later.
 [PLAN] Current plan and progress:
 	- Get the current temperature in Singapore (in_progress) 
 	- Get the current temperature in Jakarta (pending) 
-	- Get the current temperature in Paris (pending) 
-	- Compare the temperatures of Singapore, Jakarta, and Paris to determine which is warmer (pending) 
 [ACTION] Call get_temperature({'city': 'Singapore'})
-[OBSERVATION] 12.0°C
-[THOUGHT] The temperature in Singapore has been retrieved. Now I will proceed to get the temperature in Jakarta.
+[OBSERVATION] -0.7°C
+[THOUGHT] I have retrieved the current temperature in Singapore, which is -0.7°C. Now I need to proceed to get the temperature in Jakarta.
 [PLAN] Current plan and progress:
 	- Get the current temperature in Singapore (done) 
 	- Get the current temperature in Jakarta (pending) 
-	- Get the current temperature in Paris (pending) 
-	- Compare the temperatures of Singapore, Jakarta, and Paris to determine which is warmer (pending) 
-[THOUGHT] I will now get the current temperature in Jakarta to continue with the comparison.
+[THOUGHT] I will now get the current temperature in Jakarta to complete my comparison with Singapore and Paris.
 [PLAN] Current plan and progress:
 	- Get the current temperature in Singapore (done) 
 	- Get the current temperature in Jakarta (in_progress) 
-	- Get the current temperature in Paris (pending) 
-	- Compare the temperatures of Singapore, Jakarta, and Paris to determine which is warmer (pending) 
 [ACTION] Call get_temperature({'city': 'Jakarta'})
-[OBSERVATION] -10.4°C
-[THOUGHT] The temperature in Jakarta has been retrieved. Next, I will get the current temperature in Paris.
+[OBSERVATION] 3.3°C
+[THOUGHT] I have now retrieved the current temperature in Jakarta, which is 3.3°C. Next, I'll compare the temperatures of Singapore, Jakarta, and Paris to determine which one is warmer.
 [PLAN] Current plan and progress:
 	- Get the current temperature in Singapore (done) 
 	- Get the current temperature in Jakarta (done) 
-	- Get the current temperature in Paris (pending) 
-	- Compare the temperatures of Singapore, Jakarta, and Paris to determine which is warmer (pending) 
-[THOUGHT] I will now get the current temperature in Paris to complete the temperature retrieval process.
+[REJECTED] All steps are complete. Return 'final_answer'.
+[THOUGHT] I have compared the temperatures from all three cities. Therefore, I can provide the final answer.
 [PLAN] Current plan and progress:
 	- Get the current temperature in Singapore (done) 
 	- Get the current temperature in Jakarta (done) 
-	- Get the current temperature in Paris (in_progress) 
-	- Compare the temperatures of Singapore, Jakarta, and Paris to determine which is warmer (pending) 
-[ACTION] Call get_temperature({'city': 'Paris'})
-[OBSERVATION] 0.3°C
-[THOUGHT] The temperature in Paris has been retrieved. Now I can compare the temperatures of Singapore, Jakarta, and Paris to determine which is warmer.
-[PLAN] Current plan and progress:
-	- Get the current temperature in Singapore (done) 
-	- Get the current temperature in Jakarta (done) 
-	- Get the current temperature in Paris (done) 
-	- Compare the temperatures of Singapore, Jakarta, and Paris to determine which is warmer (pending) 
-[THOUGHT] Now, I will compare the temperatures to find out which city is warmer. The temperatures are: Singapore - 12.0°C, Jakarta - -10.4°C, and Paris - 0.3°C. Singapore is the warmest.
-[PLAN] Current plan and progress:
-	- Get the current temperature in Singapore (done) 
-	- Get the current temperature in Jakarta (done) 
-	- Get the current temperature in Paris (done) 
-	- Compare the temperatures of Singapore, Jakarta, and Paris to determine which is warmer (in_progress) 
-[THOUGHT] I have completed all steps, and now I can provide the answer on which city is the warmest.
-[PLAN] Current plan and progress:
-	- Get the current temperature in Singapore (done) 
-	- Get the current temperature in Jakarta (done) 
-	- Get the current temperature in Paris (done) 
-	- Compare the temperatures of Singapore, Jakarta, and Paris to determine which is warmer (done) 
-[ANSWER]: Singapore is currently the warmest among Singapore, Jakarta, and Paris with a temperature of 12.0°C.
+[ANSWER]: It is currently warmer in Paris (25.3°C) than in Singapore (-0.7°C) and Jakarta (3.3°C).
 </pre>
 </div>
 </div>
@@ -9289,16 +9239,25 @@ useful facts, return an empty list.
 	- The user always wants temperatures in Celsius and distances in kilometers.
 	- The user lives in Singapore and works in the Asia/Singapore time zone.
 	- The user of travels acorss South-East Asia but also to Europe.
-[THOUGHT] I need to create a plan to buy Microsoft shares. First, I should gather the number of shares and the price per share before executing the purchase.
+[THOUGHT] I need to create a plan to buy Microsoft shares, which involves determining the price per share and the amount to purchase.
 [PLAN] Current plan and progress:
-	- Ask the user for the number of Microsoft shares they want to buy and the price per share. (pending) 
-	- Execute the purchase of Microsoft shares once the required information is obtained. (pending) 
-[THOUGHT] I need to know how many shares the user wants to buy and the price per share to proceed with the purchase.
+	- Determine the price per share of Microsoft. (pending) 
+	- Decide the amount of shares to buy. (pending) 
+[THOUGHT] I will now proceed to determine the price per share of Microsoft to continue with the buying process.
 [PLAN] Current plan and progress:
-	- Ask the user for the number of Microsoft shares they want to buy and the price per share. (in_progress) 
-	- Execute the purchase of Microsoft shares once the required information is obtained. (pending) 
-[ASK USER] How many Microsoft shares would you like to buy and what is the price per share?
-RESPONSE: How many Microsoft shares would you like to buy and what is the price per share?
+	- Determine the price per share of Microsoft. (in_progress) 
+	- Decide the amount of shares to buy. (pending) 
+[REJECTED] Tool 'get_stock_price' does not exist. Available tools: ['add_numbers', 'buy_shares', 'get_temperature']. Use one of them, complete the step with a reasoning_step, or mark it 'blocked' via update_plan.
+[THOUGHT] Since there's no available tool to get the stock price, I'll have to indicate that this step is blocked due to lack of available resources.
+[PLAN] Current plan and progress:
+	- Determine the price per share of Microsoft. (blocked) 
+	- Decide the amount of shares to buy. (pending) 
+[THOUGHT] I need to determine the amount of shares the user wants to buy in order to proceed with the purchase.
+[PLAN] Current plan and progress:
+	- Determine the price per share of Microsoft. (blocked) 
+	- Decide the amount of shares to buy. (in_progress) 
+[ASK USER] How many shares of Microsoft would you like to buy?
+RESPONSE: How many shares of Microsoft would you like to buy?
 </pre>
 </div>
 </div>
@@ -9338,12 +9297,15 @@ RESPONSE: How many Microsoft shares would you like to buy and what is the price 
 
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre style="overflow-x: auto; white-space: pre; max-width: 100%;">[RESUME] User replied: 200 shares.
-[THOUGHT] Now that I have the number of shares, I still need the price per share to proceed with the purchase.
+[THOUGHT] The user has provided the amount of shares to buy, which is 200. I will now mark this step as done.
 [PLAN] Current plan and progress:
-	- Ask the user for the number of Microsoft shares they want to buy and the price per share. (done) 
-	- Execute the purchase of Microsoft shares once the required information is obtained. (pending) 
-[ASK USER] What is the price per share for Microsoft?
-[ANSWER]: What is the price per share for Microsoft?
+	- Determine the price per share of Microsoft. (blocked) 
+	- Decide the amount of shares to buy. (done) 
+[THOUGHT] Since I cannot determine the price of Microsoft shares and have the number of shares the user wants to buy, I cannot proceed with buying the shares. I will inform the user.
+[PLAN] Current plan and progress:
+	- Determine the price per share of Microsoft. (blocked) 
+	- Decide the amount of shares to buy. (done) 
+[ANSWER]: I cannot proceed with the purchase of Microsoft shares because I do not have the current price per share. Please check the price and let me know.
 </pre>
 </div>
 </div>
@@ -9382,18 +9344,33 @@ RESPONSE: How many Microsoft shares would you like to buy and what is the price 
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">[RESUME] User replied: 56.30 USD.
-[THOUGHT] Now that I have the number of shares (200) and the price per share (56.30 USD), I can proceed to execute the purchase of Microsoft shares.
+<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">[MEMORY] Retrieved facts from long-term memory
+	- The user has recently created a brokerage account for buying stocks.
+	- The user always wants temperatures in Celsius and distances in kilometers.
+	- The user prefers flights with at most one layover and an aisle seat.
+[THOUGHT] The plan involves two steps to complete the purchase of Microsoft shares: one for initiating the purchase and another for confirming the transaction.
 [PLAN] Current plan and progress:
-	- Ask the user for the number of Microsoft shares they want to buy and the price per share. (done) 
-	- Execute the purchase of Microsoft shares once the required information is obtained. (in_progress) 
+	- Buy 200 shares of Microsoft at 56.30 USD per share. (pending) 
+	- Confirm the purchase transaction. (pending) 
+[THOUGHT] I will now proceed to buy 200 shares of Microsoft at 56.30 USD per share.
+[PLAN] Current plan and progress:
+	- Buy 200 shares of Microsoft at 56.30 USD per share. (in_progress) 
+	- Confirm the purchase transaction. (pending) 
 [ACTION] Call buy_shares({'symbol': 'MSFT', 'amount': 200, 'price': 56.3})
 [OBSERVATION] Order for 200 MSFT shares for 56.3 per share successfully placed
-[THOUGHT] The purchase of Microsoft shares was successfully completed.
+[THOUGHT] The purchase of 200 shares of Microsoft has been successfully placed.
 [PLAN] Current plan and progress:
-	- Ask the user for the number of Microsoft shares they want to buy and the price per share. (done) 
-	- Execute the purchase of Microsoft shares once the required information is obtained. (done) 
-[ANSWER]: Order for 200 MSFT shares at $56.30 per share has been successfully placed.
+	- Buy 200 shares of Microsoft at 56.30 USD per share. (done) 
+	- Confirm the purchase transaction. (pending) 
+[THOUGHT] Since the order has been placed successfully, I will confirm the purchase transaction now.
+[PLAN] Current plan and progress:
+	- Buy 200 shares of Microsoft at 56.30 USD per share. (done) 
+	- Confirm the purchase transaction. (in_progress) 
+[THOUGHT] The purchase of Microsoft shares has been successfully confirmed, and all steps in the plan are complete.
+[PLAN] Current plan and progress:
+	- Buy 200 shares of Microsoft at 56.30 USD per share. (done) 
+	- Confirm the purchase transaction. (done) 
+[ANSWER]: You have successfully purchased 200 shares of Microsoft at 56.30 USD per share.
 </pre>
 </div>
 </div>
@@ -9433,7 +9410,17 @@ RESPONSE: How many Microsoft shares would you like to buy and what is the price 
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=c05bc2c5-87bf-44e7-94cf-916bf555c1e0">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e24511a6-3359-400a-b9e0-1d3521c6b4d2">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=27650be9-5cfb-4a7a-9dd8-2f2a0ca44f5c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>

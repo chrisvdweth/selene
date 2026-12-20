@@ -7315,7 +7315,7 @@ a.anchor-link {
                 messageStyle: 'none',
                 CommonHTML: {
                     linebreaks: {
-                    automatic: true
+                    automatic: false
                     }
                 }
             });
@@ -7508,20 +7508,23 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style id="scrollmath-style">
+/* MathJax 3 */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding-bottom: 0.5em;
+}
+/* MathJax 2 */
+.MathJax_Display, .MJXc-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+</style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light" style="padding: 0px; margin:0px; background-color: #EFEFEF;">
 <main style="max-width: 800px; margin: auto; padding-top:25px; background-color: white;">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c1e01d0a-234c-4db7-9ac9-8d22c01ef20f">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="SELENE Logo" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/logo/selene-logo-640.png" style="max-height:75px;"/></p>
-<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
-</div>
-</div>
-</div>
-</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7521f4c0-9a54-4ba5-88f1-8cc52020986a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -8184,7 +8187,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="FP32" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-fp32.png" style="margin:auto;max-width:800px;width:100%"/></p>
+<p style="text-align: justify;"><img alt="FP32" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-fp32.png" style="margin:auto;max-width:800px;width:100%;display:block;"/></p>
 </div>
 </div>
 </div>
@@ -8208,7 +8211,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="FP32 vs. FP16" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-fp32-vs-fp16.png" style="margin:auto;max-width:800px;width:100%"/></p>
+<p style="text-align: justify;"><img alt="FP32 vs. FP16" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-fp32-vs-fp16.png" style="margin:auto;max-width:800px;width:100%;display:block;"/></p>
 </div>
 </div>
 </div>
@@ -8230,7 +8233,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="FP32 vs. BF16" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-fp32-vs-bf16.png" style="margin:auto;max-width:800px;width:100%"/></p>
+<p style="text-align: justify;"><img alt="FP32 vs. BF16" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-fp32-vs-bf16.png" style="margin:auto;max-width:800px;width:100%;display:block;"/></p>
 </div>
 </div>
 </div>
@@ -8252,7 +8255,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="FP32 vs. INT8" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-fp32-vs-int8.png" style="margin:auto;max-width:800px;width:100%"/></p>
+<p style="text-align: justify;"><img alt="FP32 vs. INT8" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-fp32-vs-int8.png" style="margin:auto;max-width:800px;width:100%;display:block;"/></p>
 </div>
 </div>
 </div>
@@ -8639,7 +8642,7 @@ Number of bits to store INT8:  8
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-input-fp32.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-input-fp32.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8660,7 +8663,7 @@ Number of bits to store INT8:  8
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-input-fp32-subset.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-input-fp32-subset.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8792,7 +8795,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-asymmetric.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-asymmetric.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -8933,7 +8936,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-symmetric.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-symmetric.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -9640,7 +9643,7 @@ $\begin{bmatrix} 0.33 &amp; 4.03 &amp; 2.15 &amp; -0.10 \\ -0.03 &amp; 0.70 &amp
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-asymmetric-outlier.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-asymmetric-outlier.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -9661,7 +9664,7 @@ $\begin{bmatrix} 0.33 &amp; 4.03 &amp; 2.15 &amp; -0.10 \\ -0.03 &amp; 0.70 &amp
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-symmetric-outlier.png" style="margin:auto;max-width:800px;width:100%"/>
+<img alt="No description has been provided for this image" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-symmetric-outlier.png" style="margin:auto;max-width:800px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -9909,7 +9912,7 @@ $\begin{bmatrix} -0.48 &amp; 1.60 &amp; 1.90 &amp; 0.33 \\ 0.49 &amp; 0.03 &amp;
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<img alt="Fake Quant - Illustration" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-fake-quant.png" style="margin:auto;max-width:700px;width:100%"/>
+<img alt="Fake Quant - Illustration" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/nnquantization/nnquantization-example-fake-quant.png" style="margin:auto;max-width:700px;width:100%;display:block;"/>
 </div>
 </div>
 </div>
@@ -9961,7 +9964,7 @@ $\begin{bmatrix} -0.48 &amp; 1.60 &amp; 1.90 &amp; 0.33 \\ 0.49 &amp; 0.03 &amp;
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="Mixed Precision Training with Loss Scaling" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/mixedprecision/mixed-precision-loss-scaling.png" style="margin:auto;max-width:800px;width:100%"/></p>
+<p style="text-align: justify;"><img alt="Mixed Precision Training with Loss Scaling" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/mixedprecision/mixed-precision-loss-scaling.png" style="margin:auto;max-width:800px;width:100%;display:block;"/></p>
 </div>
 </div>
 </div>
@@ -9999,7 +10002,17 @@ $\begin{bmatrix} -0.48 &amp; 1.60 &amp; 1.90 &amp; 0.33 \\ 0.49 &amp; 0.03 &amp;
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=c99fffda-137d-4f38-a907-34b1e7f194fb">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=31985ccd-06d8-4725-abb0-c7aab5ad3097">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=9048a7cb-2e91-4c43-9f4c-df2e0f9f4014">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>

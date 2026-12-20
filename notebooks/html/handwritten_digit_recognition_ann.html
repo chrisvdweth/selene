@@ -7315,7 +7315,7 @@ a.anchor-link {
                 messageStyle: 'none',
                 CommonHTML: {
                     linebreaks: {
-                    automatic: true
+                    automatic: false
                     }
                 }
             });
@@ -7508,20 +7508,23 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style id="scrollmath-style">
+/* MathJax 3 */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding-bottom: 0.5em;
+}
+/* MathJax 2 */
+.MathJax_Display, .MJXc-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+</style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light" style="padding: 0px; margin:0px; background-color: #EFEFEF;">
 <main style="max-width: 800px; margin: auto; padding-top:25px; background-color: white;">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=53621f78-15f4-4149-9e0a-0fe1c73139ad">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="SELENE Logo" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/logo/selene-logo-640.png" style="max-height:75px;"/></p>
-<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
-</div>
-</div>
-</div>
-</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0b809f76-f3ab-4efe-b722-6932433e1afd">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -7594,9 +7597,7 @@ a.anchor-link {
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|█████████████████████████████████████| 11.6M/11.6M [00:00&lt;00:00, 18.6MiB/s]</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -7607,10 +7608,7 @@ a.anchor-link {
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">
-</pre>
-</div>
+
 </div>
 </div>
 </div>
@@ -8362,10 +8360,7 @@ $$</p>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 417.15it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8464,12 +8459,7 @@ $$</p>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 938/938 [00:02&lt;00:00, 314.84it/s]
-100%|████████████████████████████████████████| 938/938 [00:01&lt;00:00, 509.61it/s]
-100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 591.41it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8480,12 +8470,7 @@ $$</p>
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 938/938 [00:02&lt;00:00, 324.43it/s]
-100%|████████████████████████████████████████| 938/938 [00:01&lt;00:00, 523.10it/s]
-100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 589.31it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8496,12 +8481,7 @@ $$</p>
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 938/938 [00:02&lt;00:00, 326.46it/s]
-100%|████████████████████████████████████████| 938/938 [00:01&lt;00:00, 476.34it/s]
-100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 590.36it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8512,12 +8492,7 @@ $$</p>
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 938/938 [00:02&lt;00:00, 324.78it/s]
-100%|████████████████████████████████████████| 938/938 [00:01&lt;00:00, 493.98it/s]
-100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 589.79it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8528,12 +8503,7 @@ $$</p>
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 938/938 [00:02&lt;00:00, 324.80it/s]
-100%|████████████████████████████████████████| 938/938 [00:01&lt;00:00, 524.41it/s]
-100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 592.39it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8544,12 +8514,7 @@ $$</p>
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 938/938 [00:02&lt;00:00, 326.00it/s]
-100%|████████████████████████████████████████| 938/938 [00:01&lt;00:00, 521.07it/s]
-100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 589.23it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8560,12 +8525,7 @@ $$</p>
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 938/938 [00:02&lt;00:00, 324.34it/s]
-100%|████████████████████████████████████████| 938/938 [00:01&lt;00:00, 519.89it/s]
-100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 589.04it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8576,12 +8536,7 @@ $$</p>
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 938/938 [00:02&lt;00:00, 324.45it/s]
-100%|████████████████████████████████████████| 938/938 [00:01&lt;00:00, 522.55it/s]
-100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 588.84it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8592,12 +8547,7 @@ $$</p>
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 938/938 [00:02&lt;00:00, 324.55it/s]
-100%|████████████████████████████████████████| 938/938 [00:01&lt;00:00, 495.74it/s]
-100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 591.82it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8608,12 +8558,7 @@ $$</p>
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 938/938 [00:02&lt;00:00, 325.00it/s]
-100%|████████████████████████████████████████| 938/938 [00:01&lt;00:00, 473.09it/s]
-100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 366.78it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8799,10 +8744,7 @@ $$</p>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|████████████████████████████████████████| 157/157 [00:00&lt;00:00, 538.11it/s]
-</pre>
-</div>
+
 </div>
 </div>
 </div>
@@ -8979,7 +8921,17 @@ $$</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=a1155c7e-32c7-46e4-99a0-dd78b4a3ba0a">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1843d61c-06ff-4ee3-956d-ff2c72abf849">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=f714b8df-b1eb-47a9-a1af-21829b911342">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>

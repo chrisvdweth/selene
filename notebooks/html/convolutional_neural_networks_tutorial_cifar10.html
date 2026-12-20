@@ -7315,7 +7315,7 @@ a.anchor-link {
                 messageStyle: 'none',
                 CommonHTML: {
                     linebreaks: {
-                    automatic: true
+                    automatic: false
                     }
                 }
             });
@@ -7508,20 +7508,23 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration --><style id="scrollmath-style">
+/* MathJax 3 */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding-bottom: 0.5em;
+}
+/* MathJax 2 */
+.MathJax_Display, .MJXc-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+</style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light" style="padding: 0px; margin:0px; background-color: #EFEFEF;">
 <main style="max-width: 800px; margin: auto; padding-top:25px; background-color: white;">
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f13ea2a9-f73f-46a2-b707-140fcb0aa0af">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="SELENE Logo" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/logo/selene-logo-640.png" style="max-height:75px;"/></p>
-<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
-</div>
-</div>
-</div>
-</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=95fbb84d-0b6e-41ad-9af0-3740bd3ef7c2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
@@ -8208,7 +8211,7 @@ Validation samples: 10000
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="CNN Architecture - CIFAR10 Training" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/cnn/cnn-example-basic-network-cifar10.png" style="margin:auto;width:90%"/></p>
+<p style="text-align: justify;"><img alt="CNN Architecture - CIFAR10 Training" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/cnn/cnn-example-basic-network-cifar10.png" style="margin:auto;width:90%;display:block;"/></p>
 </div>
 </div>
 </div>
@@ -8307,12 +8310,7 @@ Validation samples: 10000
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:17&lt;00:00, 36.63it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:14&lt;00:00, 42.17it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:03&lt;00:00, 42.78it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8323,12 +8321,7 @@ Validation samples: 10000
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:16&lt;00:00, 37.25it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:14&lt;00:00, 42.64it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:03&lt;00:00, 42.70it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8339,12 +8332,7 @@ Validation samples: 10000
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:16&lt;00:00, 36.95it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:14&lt;00:00, 42.60it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:03&lt;00:00, 42.98it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8355,12 +8343,7 @@ Validation samples: 10000
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:16&lt;00:00, 36.78it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:14&lt;00:00, 41.96it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:03&lt;00:00, 42.66it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8371,12 +8354,7 @@ Validation samples: 10000
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:16&lt;00:00, 37.03it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:14&lt;00:00, 42.63it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:03&lt;00:00, 40.24it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8387,12 +8365,7 @@ Validation samples: 10000
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:17&lt;00:00, 36.60it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:14&lt;00:00, 42.54it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:03&lt;00:00, 41.83it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8403,12 +8376,7 @@ Validation samples: 10000
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:17&lt;00:00, 36.43it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:14&lt;00:00, 41.82it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:03&lt;00:00, 42.34it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8419,12 +8387,7 @@ Validation samples: 10000
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:17&lt;00:00, 36.74it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:14&lt;00:00, 41.80it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:03&lt;00:00, 42.59it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8435,12 +8398,7 @@ Validation samples: 10000
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:17&lt;00:00, 36.73it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:14&lt;00:00, 42.52it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:03&lt;00:00, 42.55it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8451,12 +8409,7 @@ Validation samples: 10000
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:17&lt;00:00, 36.39it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 625/625 [00:14&lt;00:00, 41.90it/s]
-100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:03&lt;00:00, 42.26it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8538,10 +8491,7 @@ Validation samples: 10000
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre style="overflow-x: auto; white-space: pre; max-width: 100%;">100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [00:03&lt;00:00, 41.80it/s]
-</pre>
-</div>
+
 </div>
 <div class="jp-OutputArea-child" style="table-layout: auto;">
 
@@ -8748,7 +8698,17 @@ Validation samples: 10000
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=bcda4c4f-ee7f-42f7-868b-905a2a676736">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=149324d2-cf08-423b-b6b0-4b9f54eb9957">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p style="text-align: justify;"><strong>Disclaimer:</strong> This Jupyter Notebook contains content generated with the assistance of AI. While every effort has been made to review and validate the outputs, users should independently verify critical information before relying on it. The SELENE notebook repository is constantly evolving. We recommend downloading or pulling the latest version of this notebook from Github.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=208ef4d0-03db-4445-9058-3d6bf131506d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>

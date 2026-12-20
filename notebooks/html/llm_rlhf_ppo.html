@@ -7587,7 +7587,7 @@ mjx-container[display="true"] {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="Post-Training - Common Pipeline" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/llmposttraining/llmposttraining-common-pipeline.png" style="margin:auto;max-width:1200px;width:100%"/></p>
+<p style="text-align: justify;"><img alt="Post-Training - Common Pipeline" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/llmposttraining/llmposttraining-common-pipeline.png" style="margin:auto;max-width:1200px;width:100%;display:block;"/></p>
 </div>
 </div>
 </div>
@@ -7689,7 +7689,7 @@ mjx-container[display="true"] {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="RL Framework" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/rlhf/rlhf-basic-rl-framework.png" style="margin:auto;max-width:800px;width:100%"/></p>
+<p style="text-align: justify;"><img alt="RL Framework" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/rlhf/rlhf-basic-rl-framework.png" style="margin:auto;max-width:800px;width:100%;display:block;"/></p>
 </div>
 </div>
 </div>
@@ -9019,7 +9019,7 @@ $$</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p style="text-align: justify;">$$\large
-\hat g_ = \sum_{t=1}^T\nabla_\theta\log\pi_\theta(y_t\mid\mathbf{x},\mathbf{y}_{&lt;t})\;\underbrace{\left[r_\phi(\mathbf{x},\mathbf{y}) - \beta\sum_{k=t}^{T}\kappa_k\right]}_{\hat R_t(\mathbf{x},\mathbf{y})}
+\hat g_ = \sum_{t=1}^T\nabla_\theta\log\pi_\theta(y_t\mid\mathbf{x},\mathbf{y}_{&lt;t})\;\underbrace{\left[r_\phi(\mathbf{x},\mathbf{y}) - \beta\sum_{\textcolor{red}{k=t}}^{T}\kappa_k\right]}_{\hat R_t(\mathbf{x},\mathbf{y})}
 $$</p>
 </div>
 </div>
@@ -9041,7 +9041,7 @@ $$</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p style="text-align: justify;">$$\large
-\hat{R}(\mathbf{x},\mathbf{y}) = r_\phi(\mathbf{x},\mathbf{y}) - \beta\sum_{k=t}^{T}\log\frac{\pi_\theta(y_t\mid\mathbf{x},\mathbf{y}_{&lt;k})}{\pi_{\text{ref}}(y_k\mid\mathbf{x},\mathbf{y}_{&lt;k})}
+\hat{R}(\mathbf{x},\mathbf{y}) = r_\phi(\mathbf{x},\mathbf{y}) - \beta\sum_{\textcolor{red}{k=t}}^{T}\log\frac{\pi_\theta(y_t\mid\mathbf{x},\mathbf{y}_{&lt;k})}{\pi_{\text{ref}}(y_k\mid\mathbf{x},\mathbf{y}_{&lt;k})}
 $$</p>
 </div>
 </div>
@@ -9063,7 +9063,7 @@ $$</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p style="text-align: justify;">$$\large
-G_t(\mathbf{x},\mathbf{y})=\sum_{k=t}^{T}\hat{R}_{k}(\mathbf{x},\mathbf{y})=r_\phi(\mathbf{x},\mathbf{y})-\beta\sum_{k=t}^{T}\log\frac{\pi_\theta(y_{k}\mid\mathbf{x},\mathbf{y}_{&lt;k})}{\pi_{\text{ref}}(y_{k}\mid\mathbf{x},\mathbf{y}_{&lt;k})}
+G_t(\mathbf{x},\mathbf{y})=\sum_{\textcolor{red}{k=t}}^{T}\hat{R}_{k}(\mathbf{x},\mathbf{y})=r_\phi(\mathbf{x},\mathbf{y})-\beta\sum_{\textcolor{red}{k=t}}^{T}\log\frac{\pi_\theta(y_{\textcolor{red}{k}}\mid\mathbf{x},\mathbf{y}_{&lt;\textcolor{red}{k}})}{\pi_{\text{ref}}(y_{\textcolor{red}{k}}\mid\mathbf{x},\mathbf{y}_{&lt;\textcolor{red}{k}})}
 $$</p>
 </div>
 </div>
@@ -9151,7 +9151,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="RLHF Value Model - Naive Setup" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/llmposttraining/llmposttraining-rlhf-value-model.png" style="margin:auto;max-width:350px;width:100%"/></p>
+<p style="text-align: justify;"><img alt="RLHF Value Model - Naive Setup" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/llmposttraining/llmposttraining-rlhf-value-model.png" style="margin:auto;max-width:350px;width:100%;display:block;"/></p>
 </div>
 </div>
 </div>
@@ -10193,7 +10193,7 @@ $$</p>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p style="text-align: justify;"><img alt="RLHF Reward Model - Basic Setup" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/llmposttraining/llmposttraining-rlhf-reward-model.png" style="margin:auto;max-width:600px;width:100%"/></p>
+<p style="text-align: justify;"><img alt="RLHF Reward Model - Basic Setup" src="https://raw.githubusercontent.com/chrisvdweth/selene/refs/heads/master/notebooks/images/illustrations/llmposttraining/llmposttraining-rlhf-reward-model.png" style="margin:auto;max-width:600px;width:100%;display:block;"/></p>
 </div>
 </div>
 </div>
